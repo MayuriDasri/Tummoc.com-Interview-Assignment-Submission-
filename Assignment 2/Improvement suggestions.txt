@@ -1,0 +1,12 @@
+
+Suggested Improvements
+
+1.Improve app performance while loading BMTC Pass module
+
+2.Display clearer payment failure and retry messages
+
+3.Optimize UI for small screen devices
+
+4.Add loading indicators during network calls
+
+5.Improve back navigation consistency across flows

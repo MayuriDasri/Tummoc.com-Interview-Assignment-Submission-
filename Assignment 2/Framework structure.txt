@@ -1,0 +1,14 @@
+TummocAutomation/
+│
+├── src/test/java
+│   ├── base
+│   │   └── BaseTest.java
+│   ├── pages
+│   │   └── BMTCPassPage.java
+│   ├── tests
+│   │   └── BMTCPassBookingTest.java
+│   └── utils
+│       └── DriverFactory.java
+│
+├── testng.xml
+└── pom.xml
